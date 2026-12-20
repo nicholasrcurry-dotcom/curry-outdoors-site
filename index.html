@@ -146,6 +146,34 @@
       footer a:hover {
         color: var(--text);
       }
+      .getapp {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin: 0 0 6px;
+      }
+      .btn.alt {
+        background: transparent;
+        border: 1px solid var(--accent);
+        color: var(--accent);
+      }
+      .btn.alt:hover {
+        background: var(--surface);
+        color: var(--focus);
+      }
+      .steps {
+        color: var(--muted);
+        margin: 14px 0 0;
+        padding-left: 22px;
+      }
+      .steps li + li {
+        margin-top: 6px;
+      }
+      .small {
+        font-size: 14px;
+        color: var(--faint);
+        margin: 12px 0 0;
+      }
       @media (prefers-reduced-motion: reduce) {
         .btn {
           transition: none;
@@ -160,6 +188,22 @@
         A shared map for your hunting property — stands, trail cameras, sightings and the group
         chat that ties them together.
       </p>
+
+      <section class="card" id="get-the-app" aria-labelledby="get">
+        <h2 id="get">Get the app</h2>
+        <p>Free for your whole crew.</p>
+        <div class="getapp">
+          <a class="btn" href="https://apps.apple.com/us/app/old-crew-outdoors/id6809889665">iPhone: App Store</a>
+          <a class="btn alt" href="./old-crew-outdoors.apk" download>Download for Android</a>
+        </div>
+        <p class="small" style="margin-top: 16px">Not on Google Play yet. To install on Android:</p>
+        <ol class="steps">
+          <li>Open this page on your Android phone and tap <em>Download for Android</em> (about 80&nbsp;MB, so Wi-Fi helps).</li>
+          <li>Open the downloaded file. If Android says apps from this source aren't allowed, tap <em>Settings</em>, turn on <em>Allow from this source</em>, then go back.</li>
+          <li>Tap <em>Install</em>. If Play Protect asks, choose <em>Install anyway</em>.</li>
+        </ol>
+        <p class="small">Needs a 64-bit Android phone, which is almost any phone from the last several years.</p>
+      </section>
 
       <section class="card" aria-labelledby="support">
         <h2 id="support">Support</h2>
